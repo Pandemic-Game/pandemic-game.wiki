@@ -1,0 +1,1 @@
+* [November 20, 2020](https://docs.google.com/document/d/1qCLaEpuAyhrBeSJvP03DtLZIgsMUQk_90GkmIAztHww/edit?usp=sharing)
