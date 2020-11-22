@@ -39,20 +39,11 @@ Every action in the game directly influences some of the simulation parameters R
 
 
 | Action name | R effect | Alfa effect | GDP effect |
-| --- | :-- | --: | :-: |
+| - | - | - | - |
+| - | - | - | - |
+| - | - | - | - |
 
-|-
-| 
-| 
-| 
-|
-|-
-|-
-| 
-| 
-| 
-|
-|-
+
 
 {| 
 |+ Caption: Investment actions
