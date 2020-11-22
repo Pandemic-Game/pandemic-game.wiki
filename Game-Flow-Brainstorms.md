@@ -36,6 +36,8 @@ It would be nice to include wellbeing to our game. Maybe we could model this bas
 
 Every action in the game directly influences some of the simulation parameters R (reproductive number), Alfa (infections from outside), H (hospital capacity) and GDP.
 
+Note: these tables contain the current values from the simulator, and will need to be updated during development. 
+
 
 ## Legislative Actions
 | Action name | R effect | Alfa effect | GDP effect |
