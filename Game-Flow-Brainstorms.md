@@ -10,9 +10,9 @@ If your design focuses more on specific aspects of the UI (how to present partic
 
 # Core Gameplay with the simulator
 
-![](https://miro.com/app/board/o9J_lejGBBA=/)
-
 Each turn the user is presented with the relevant indicators for the state of the game world. The player can choose several actions that will affect the state of the world in the next turn. When the turn ends, the next world state is computed based on the current world state, the effects of the player actions and, any new random events that are in effect for the next turn. The player can perform two different types of actions, investment actions and legislative actions. 
+
+<iframe width="768" height="432" src="https://miro.com/app/live-embed/o9J_lejGBBA=/?moveToViewport=-1188,-1138,2171,1356" frameBorder="0" scrolling="no" allowFullScreen></iframe>
 
 ## Investments
 Investment actions cost money, but will give advantages later on in the game (for example, quarantining people will only become available after the player has invested in quarantaine capacity). Their impact on the simulation parameters will be minimal, tough. Legislative actions, on the other hand, have no cost, but will have much more impact on the simulation parameters.
