@@ -39,10 +39,10 @@ Every action in the game directly influences some of the simulation parameters R
 
 ## Legislative Actions
 | Action name | R effect | Alfa effect | GDP effect |
+| ----------- | -------- | ----------- | ---------- |
 | Open | = 1.08 | 0 | 0 |
 | New Normal | = 1.0 | 0 | 0 |
 | Lock Down | = 0.95 | = 0 | - 0.1 |
-|  | | |
 
 
 ## Investment Actions
