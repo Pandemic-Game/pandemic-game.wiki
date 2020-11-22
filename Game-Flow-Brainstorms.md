@@ -10,6 +10,8 @@ If your design focuses more on specific aspects of the UI (how to present partic
 
 # Core Gameplay with the simulator
 
+![](https://miro.com/app/board/o9J_lejGBBA=/)
+
 Each turn the user is presented with the relevant indicators for the state of the game world. The player can choose several actions that will affect the state of the world in the next turn. When the turn ends, the next world state is computed based on the current world state, the effects of the player actions and, any new random events that are in effect for the next turn. The player can perform two different types of actions, investment actions and legislative actions. 
 
 ## Investments
