@@ -37,37 +37,21 @@ It would be nice to include wellbeing to our game. Maybe we could model this bas
 Every action in the game directly influences some of the simulation parameters R (reproductive number), Alfa (infections from outside), H (hospital capacity) and GDP.
 
 
-
+## Legislative Actions
 | Action name | R effect | Alfa effect | GDP effect |
 | - | - | - | - |
 | - | - | - | - |
 | - | - | - | - |
 
 
+## Investment Actions
 
-{| 
-|+ Caption: Investment actions
-|-
-! Action name
-! R effect
-! Alfa effect
-! H effect 
-! Cost
-|-
-| 
-| 
-| 
-|
-|
-|-
-|-
-| 
-| 
-| 
-|
-|
-|-
-|}
+| Action name | R effect | Alfa effect | H effect | Cost |
+| - | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
+
+## Parameter values
 
 In order to make the game realistic, we can use existing research on the effectiveness of interventions. For example, the figure below gives a nice overview (Haug, N. et al. Ranking the effectiveness of worldwide COVID-19 government interventions. Nat. Hum. Behav. 1–10 (2020) doi:10/ghj9f4, https://www.nature.com/articles/s41562-020-01009-0)
 ![](https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41562-020-01009-0/MediaObjects/41562_2020_1009_Fig1_HTML.png?as=webp)
