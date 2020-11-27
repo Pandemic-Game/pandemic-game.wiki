@@ -31,3 +31,8 @@ What data we could collect (with consent):
 Where do we store data?
 - Ideally, data is stored within the EU.
 - We need to have clear agreements on who can process what data. Also to prevent data loss :) 
+
+This is a good example of a consent form: https://www.surfspot.nl/ Why:
+- the cookie button remains accessible even after the user made a choice. So it is easy for the user to change things later on. According to the GDPR, it should be as easy to revoke consent as it was to give it. Most websites don't follow this rule - as soon as you've make your cookie choices, that form is forever gone so the only way to change smth is to delete cookies and revisit the webpage.
+- they don't have use many cookies so it's possible that the user understands what they are consenting to
+- easy to access the cookie statement. We'll need to have a privacy statement where we describe what data we collect and how we use it. 
